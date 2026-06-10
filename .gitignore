@@ -13,6 +13,9 @@ data/
 *.mat
 *.zip
 
+# Reproduction outputs (released with the paper, not in the public repo)
+results/
+
 # OS / editor
 .DS_Store
 Thumbs.db

@@ -4,7 +4,9 @@ Reference Python implementation for the paper:
 
 > **An Interpretable Peak-Anchored Pipeline for Shank-IMU Gait Event Detection: Uncertainty Quantification and Cross-Dataset Benchmarking**
 > Vidyapati Kumar, Dilip Kumar Pratihar, Md. Jalil Piran
-> *Journal of Biomechanics* (under review), 2026.
+> Manuscript in preparation, 2026.
+
+> **Note.** Result tables and figures are not included in this repository at this time. They will be released here together with the paper. The scripts in `scripts/` regenerate every paper table and figure end-to-end from the two raw datasets.
 
 ## What this pipeline does
 
@@ -56,10 +58,6 @@ imu-gait-detection/
     make_figure2_panels.py        Pipeline demonstration (Figure 2 a-d)
     make_figure3_panels.py        Validation (Figure 3 a-f)
     make_figure4_panels.py        Ablation (Figure 4 a-d)
-
-  results/                    Outputs reproduced from the paper
-    tables/                   30 CSVs (one per paper table or intermediate)
-    figures/                  29 PNGs (every panel of Figures 1-8)
 
   docs/
     reproducing_paper.md      Step-by-step reproduction guide
@@ -121,7 +119,7 @@ Then run `python src/harmonize_camargo.py` to decode the MATLAB MCOS table forma
 
 ## Reproducing the paper
 
-A pre-computed copy of every paper table and figure is committed under `results/` so reviewers can verify the published numbers without re-running anything. To regenerate them from scratch, see `docs/reproducing_paper.md` for the full step-by-step pipeline.
+The scripts in `scripts/` regenerate every paper table and figure end-to-end from the two raw datasets. See `docs/reproducing_paper.md` for the full step-by-step pipeline.
 
 In short:
 
@@ -167,11 +165,10 @@ If you use this code, please cite the paper and both datasets.
 
 ```bibtex
 @article{Kumar2026PeakAnchored,
-  title   = {An Interpretable Peak-Anchored Pipeline for Shank-IMU Gait Event Detection: Uncertainty Quantification and Cross-Dataset Benchmarking},
-  author  = {Kumar, Vidyapati and Pratihar, Dilip Kumar and Piran, Md. Jalil},
-  journal = {Journal of Biomechanics},
-  year    = {2026},
-  note    = {under review}
+  title  = {An Interpretable Peak-Anchored Pipeline for Shank-IMU Gait Event Detection: Uncertainty Quantification and Cross-Dataset Benchmarking},
+  author = {Kumar, Vidyapati and Pratihar, Dilip Kumar and Piran, Md. Jalil},
+  year   = {2026},
+  note   = {Manuscript in preparation}
 }
 
 @misc{PaciniDataset2020,
