@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Raw data (must be downloaded from Mendeley and the Camargo release)
+data/
+*.mat
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and temporary outputs
+*.log
+*.tmp
+*.bak
